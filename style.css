@@ -159,6 +159,9 @@ button {
     border: 0
 }
 
+
+
+
 .hero {
     min-height: 650px;
     display: grid;
@@ -1382,6 +1385,143 @@ button {
     opacity: 1;
     transform: translate(-50%, 0)
 }
+
+
+/* PROFESSIONAL EXPERIENCE SECTION */
+
+.experience-section {
+  border-top: 1px solid var(--line);
+}
+
+.experience-timeline {
+  position: relative;
+  margin-left: 12px;
+  padding-left: 35px;
+  border-left: 1px solid rgba(98, 221, 200, 0.3);
+}
+
+.experience-item {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.experience-marker {
+  position: absolute;
+  left: -42px;
+  top: 28px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--cyan);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 12px rgba(98, 221, 200, 0.4);
+}
+
+.experience-content {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 26px;
+  transition: border-color 0.25s, transform 0.25s;
+}
+
+.experience-content:hover {
+  border-color: rgba(98, 221, 200, 0.5);
+  transform: translateY(-3px);
+}
+
+.experience-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.experience-category {
+  font: 9px var(--mono);
+  color: var(--cyan);
+  letter-spacing: 0.12em;
+}
+
+.experience-date {
+  font: 9px var(--mono);
+  color: var(--soft);
+}
+
+.experience-content h3 {
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+
+.experience-content h4 {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cyan);
+  margin-bottom: 15px;
+}
+
+.experience-content h4 span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.experience-content p,
+.experience-content li {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.experience-content ul {
+  padding-left: 18px;
+  margin-top: 12px;
+}
+
+.experience-content li {
+  margin-bottom: 5px;
+}
+
+.experience-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 18px;
+}
+
+.experience-tools span {
+  font: 8px var(--mono);
+  color: #a9bed0;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.025);
+  padding: 6px 9px;
+  border-radius: 4px;
+}
+
+@media (max-width: 680px) {
+  .experience-timeline {
+    padding-left: 22px;
+  }
+
+  .experience-marker {
+    left: -29px;
+  }
+
+  .experience-content {
+    padding: 19px;
+  }
+
+  .experience-content h3 {
+    font-size: 16px;
+  }
+
+  .experience-date {
+    font-size: 8px;
+  }
+}
+
 
 @keyframes modalIn {
     from {
